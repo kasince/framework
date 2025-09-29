@@ -1,0 +1,10 @@
+.hover{
+    transition: all;
+}
+
+
+.hover :hover{
+opacity: 30%;
+transition-duration: 1s;
+
+}
